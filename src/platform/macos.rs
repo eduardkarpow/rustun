@@ -1,7 +1,7 @@
-use libc::{AF_INET, AF_SYSTEM, CTLIOCGINFO, PF_SYSTEM, SOCK_DGRAM, SYSPROTO_CONTROL, c_void, connect, ctl_info, getsockopt, ioctl, sockaddr_ctl, socket};
+use libc::{AF_SYSTEM, CTLIOCGINFO, PF_SYSTEM, SOCK_DGRAM, SYSPROTO_CONTROL, c_void, connect, ctl_info, getsockopt, ioctl, sockaddr_ctl, socket};
 use std::ffi::CStr;
 use std::fs::{File};
-use std::io::{Read, Result};
+use std::io::{Result};
 use std::os::fd::{FromRawFd, RawFd};
 
 const UTUN_OPT_IFNAME: i32 = 2;

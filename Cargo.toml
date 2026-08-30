@@ -5,3 +5,7 @@ edition = "2024"
 
 [dependencies]
 libc = "0.2"
+
+[[example]]
+name = "read_tcp"
+path = "examples/read_tcp.rs"

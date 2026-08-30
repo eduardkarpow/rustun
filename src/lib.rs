@@ -34,7 +34,7 @@ impl TunDevice {
 
         #[cfg(target_os = "linux")]
         {
-            Ok(n);
+            Ok(n)
         }
     }
 

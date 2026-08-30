@@ -1,6 +1,3 @@
-use std::fs::File;
-use std::io::Result;
-
 #[cfg(target_os = "linux")]
 mod linux;
 #[cfg(target_os = "linux")]
